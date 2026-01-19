@@ -2,6 +2,11 @@
 
 A simple weather application that fetches and displays real-time weather data based on city and country using a public weather API.
 
+🔗 Live Demo
+--
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://omid-shamkhali.github.io/weather-app-api/)
+
+
 ## 🚀 Features
 
 - Search weather by city and country
@@ -37,8 +42,6 @@ Fetching data with JavaScript
 
 DOM manipulation
 
-🔗 Live Demo
---
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://omid-shamkhali.github.io/weather-app-api/)
+
 
 
